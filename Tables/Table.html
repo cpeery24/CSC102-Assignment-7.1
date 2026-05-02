@@ -1,0 +1,102 @@
+<!--Kirby Potter-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="Table.css" rel = "stylesheet" type = "text/css"/> <!--links CSS file to HTML-->
+    <script src = "Table.js"></script> <!--links JS file to HTML-->
+    <title>Houndoom Master Set</title> <!-- title which can be seen on browser tab-->
+    <!--I am a Pokemon card collector, and my favorite Pokemon is Houndoom! I am completing a Houndoom master set which means collecting every single Houndoom card possible. This table is my tracker for which cards I have and which ones I still need.-->
+</head>
+<body>
+
+    <h1>Houndoom Master Set!</h1> <!--main heading-->
+
+    <img id = "Houndoom" src = "Houndoom.png"> <!--links an image of Houndoom-->
+
+    <table id = "houndoomTable"> <!--creates a table and sets id for table-->
+        <thead> <!--table header section, contains column headings-->
+            <th id = "card">Card</th>
+            <th id = "own">Own</th>
+            <th id = "cost">Cost</th>
+
+            <col id = "col1">
+            <col id = "col2">
+            <col id = "col3">
+
+        </thead>
+        <tbody> <!--data for the table is listed in this section-->
+            <tr id = "tr1"><!--first data set, tr2 is 2nd, tr3 is 3rd, etc-->
+                <td>Neo Discovery Non-Holo</td> <!--corresponds to card name column on first row-->
+                <td>Yes</td> <!--corresponds to own column on first row-->
+                <td>6</td>
+                </tr> <!-- corresponds to cost column on first row-->
+                <!--I will not add comment for each new line of data because it follows the same pattern and I think you get the point :) -->
+
+            <tr id = "tr2">
+                <td>Neo Discovery Holo</td>
+                <td>Yes</td>
+                <td>25</td>
+                </tr>
+
+            <tr id = "tr3">
+                <td>Neo Revelation Holo</td>
+                <td>Yes</td>
+                <td>60</td>
+                </tr>
+
+            <tr id = "tr4">
+                <td>Neo Destiny Holo</td>
+                <td>Yes</td>
+                <td>80</td>
+                </tr>
+
+            <tr id = "tr5">
+                <td>Karen's Houndoom VS</td>
+                <td>Yes</td>
+                <td>30</td>
+                </tr>
+
+            <tr id = "tr6">
+                <td>Aquapolis 14/147 Non-Holo</td>
+                <td>Yes</td>
+                <td>25</td>
+                </tr>
+
+            <tr id = "tr7">
+                <td>Aquapolis 14/147 Reverse Holo</td>
+                <td>Yes</td>
+                <td>32</td>
+                </tr>
+
+            <tr id = "tr8">
+                <td>Aquapolis 15/147 Non-Holo</td>
+                <td>Yes</td>
+                <td>35</td>
+                </tr>
+
+            <tr id = "tr9">
+                <td>Aquapolis 15/147 Reverse Holo</td>
+                <td>Yes</td>
+                <td>120</td>
+                </tr>
+
+            <tr id = "tr10">
+                <td>Aquapolis 15/147 Holo (Japanese)</td>
+                <td>Yes</td>
+                <td>250 (traded)</td>
+                </tr>
+        </tbody>
+    </table>
+
+    <form id = "newRow" onsubmit = "return false"> <!--creates the form to add new card data to the list-->
+        Card: <input type = "text" id = "cardName"/> <!--input field for new card name-->
+        Own: <input type = "text" id = "cardOwn"/> <!--input field for new card ownership (yes or no) -->
+        Cost: <input type = "number" id = "cardCost"/> <!--input field for new card cost-->
+        <button id = "rowButton" type = "submit" onclick="addRow()">Add Row</button> <!--function addRow() is run once the button is clicked-->
+
+    </form>
+    
+</body>
+</html>

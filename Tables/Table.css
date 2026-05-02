@@ -1,0 +1,68 @@
+body /*background color, nice Houndoom-style linear gradient*/
+{
+background: linear-gradient(to right, rgb(71, 71, 71), rgb(255, 110, 110))
+}
+
+table /*we did not get the border to work in class so I just deleted it, but I wanted to increase the table size to nearly fill the screen*/
+{
+    width: 98%;
+}
+
+h1 /* h1 heading with my new favorite Pokemon font, made sure to center */
+{
+    font-family:'Pokemon GB', sans-serif;
+    text-align: center;
+}
+
+img /*shrunk the image because it was enormous, block/auto/auto to center*/
+{
+   width: 300px;
+   height: 300px;
+   display: block;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+#card /*card column takes up 60% of space*/
+{
+    width: 60%;
+    color: white;
+    background-color: darkred;
+}
+
+#own /*own column takes up 10% of space*/
+{
+    width: 10%;
+    color: white;
+    background-color: darkred;
+}
+
+#cost /*cost column takes up the remainder of the space*/
+{
+    width: 28%;
+    color: white;
+    background-color: darkred;
+}
+
+#col1 /*not much to say, but I like the idea of a gradient for the columns similar to the gradient for my background*/
+{
+    background-color: rgb(145, 145, 145);
+}
+
+#col2
+{
+    background-color: rgb(165, 165, 165);
+}
+
+#col3
+{
+    background-color: rgb(194, 194, 194);
+}
+
+#newRow /*centered, bolded, and changed font of the newRow text*/
+{
+    color: black;
+    text-align: center;
+    font-family: 'Pokemon GB', sans-serif;
+    font-weight: bold;
+}
